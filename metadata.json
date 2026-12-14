@@ -1,0 +1,6 @@
+{
+  "name": "CoolSense ESP32 — Industrial Mini Refrigerator IoT Dashboard",
+  "description": "Dashboard monitoring dan kontrol suhu mini refrigerator berbasis ESP32 dengan logika fuzzy, dukungan sumber energi PLTS/PLN, mode demo interaktif, serta kesiapan integrasi REST API dan Firebase Realtime Database.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
